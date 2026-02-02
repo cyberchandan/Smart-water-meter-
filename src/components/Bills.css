@@ -1,0 +1,116 @@
+.bills {
+    padding: 20px;
+  }
+  
+  .bills h2 {
+    margin-bottom: 20px;
+  }
+  
+  /* SUMMARY CARDS */
+  .bill-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .bill-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  }
+  
+  .bill-card p {
+    color: #555;
+    margin-bottom: 8px;
+  }
+  
+  .bill-card h3 {
+    font-size: 22px;
+  }
+  
+  .bill-card.highlight {
+    background: linear-gradient(135deg, #ffa726, #ff9800);
+    color: #fff;
+  }
+  
+  .bill-card.highlight p {
+    color: #fff;
+  }
+  
+  .pay-btn {
+    margin-top: 12px;
+    background: #fff;
+    color: #ff9800;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  /* TABLE */
+  .section-title {
+    margin-bottom: 12px;
+  }
+  
+  .table-wrapper {
+    background: #fff;
+    border-radius: 12px;
+    overflow-x: auto;
+  }
+  
+  .payment-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .payment-table th,
+  .payment-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .payment-table th {
+    background: #f9fafb;
+    font-weight: 600;
+  }
+  
+  /* STATUS */
+  .status {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  
+  .status.paid {
+    background: #e6f7ed;
+    color: #16a34a;
+  }
+  
+  .status.pending {
+    background: #fff4e5;
+    color: #d97706;
+  }
+  
+  /* INVOICE BUTTON */
+  .invoice-btn {
+    background: #ff9800;
+    border: none;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  
+  /* MOBILE */
+  @media (max-width: 768px) {
+    .bill-cards {
+      grid-template-columns: 1fr;
+    }
+  }
+  
